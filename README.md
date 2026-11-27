@@ -18,6 +18,7 @@ Multi-chain Cosmos validator **jjozzietech**, run from the same Sydney rack.
 
 - **Kava** (`kava_2222-10`): active. [validator page](https://jjozzietech.com.au/validators/kava/)
 - **Akash** (`akashnet-2`): active. The chain has approved a move to Solana (AEP-79); timing is not yet finalised. [validator page](https://jjozzietech.com.au/validators/akash/)
+- **Babylon Genesis** (`bbn-1`): active since 27 Nov 2026, with BLS checkpoint signing. [validator page](https://jjozzietech.com.au/validators/babylon/)
 
 How it is run:
 
